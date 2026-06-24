@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ремонт пральних та посудомийних машин у Дніпрі</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b111e;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+        .heading-font {
+            font-family: 'Unbounded', sans-serif;
+        }
+        /* Стекломорфизм */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(6, 182, 212, 0.2);
+        }
+        .neon-text {
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- НАВИГАЦИЯ -->
+    <nav class="fixed w-full z-50 bg-[#0b111e]/90 backdrop-blur-md border-b border-white/5 py-4 px-4 md:px-12 flex justify-between items-center">
+        <div class="flex items-center gap-2 md:gap-3">
+            <div class="w-9 h-9 md:w-10 md:h-10 bg-cyan-500 rounded-xl flex items-center justify-center neon-glow">
+                <i class="fa-solid fa-screwdriver-wrench text-black text-lg"></i>
+            </div>
+            <span class="heading-font text-xs md:text-base font-bold tracking-wider text-cyan-400">Майстер Олександр</span>
+        </div>
+        <a href="tel:0688407675" class="bg-cyan-500 hover:bg-cyan-400 text-black font-bold px-4 py-2 rounded-xl transition-all duration-300 flex items-center gap-2 text-xs md:text-sm neon-glow">
+            <i class="fa-solid fa-phone"></i> <span>Зателефонувати</span>
+        </a>
+    </nav>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="min-h-screen pt-28 pb-12 px-4 md:px-12 max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-12 relative">
+        <div class="absolute top-1/4 left-1/4 w-48 h-48 bg-cyan-500/10 rounded-full blur-3xl -z-10 animate-pulse"></div>
+        
+        <div class="w-full lg:w-1/2 space-y-6 text-center lg:text-left" data-aos="fade-right" data-aos-duration="1000">
+            <div class="inline-flex items-center gap-2 bg-cyan-500/10 border border-cyan-500/30 px-4 py-1.5 rounded-full text-cyan-400 text-xs font-semibold uppercase tracking-widest">
+                <i class="fa-solid fa-location-dot"></i> Дніпро
+            </div>
+            <h1 class="heading-font text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-tight">
+                Професійний <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 neon-text">ремонт техніки</span>
+            </h1>
+            
+            <!-- Интеграция фотографии пралки прямо в главный блок на мобилках -->
+            <div class="block lg:hidden my-6 max-w-sm mx-auto rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                <img src="image_cd92fc.png" alt="Ремонт пральної машини" class="w-full h-auto object-cover">
+            </div>
+
+            <p class="text-gray-400 text-sm md:text-lg max-w-xl mx-auto lg:mx-0 font-light">
+                Швидкий та якісний ремонт пральних і посудомийних машин будь-якої складності. Виїзд майстра в день виклику, чесна діагностика та гарантія на роботу.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 pt-2 justify-center lg:justify-start">
+                <a href="tel:0688407675" class="bg-gradient-to-r from-cyan-500 to-blue-500 text-black text-center font-bold px-8 py-4 rounded-2xl text-base md:text-lg hover:opacity-90 transition-all shadow-xl shadow-cyan-500/20">
+                    <i class="fa-solid fa-phone mr-2"></i> 068 840 7675
+                </a>
+                <a href="#propositions" class="glass-card hover:bg-white/10 text-white text-center font-semibold px-8 py-4 rounded-2xl text-base md:text-lg transition-all flex items-center justify-center gap-2">
+                    Що ми пропонуємо <i class="fa-solid fa-arrow-down text-sm"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Большое фото пралки для ПК версии с 3D эффектом наклона -->
+        <div class="hidden lg:block lg:w-5/12" data-aos="fade-left" data-aos-duration="1000" data-tilt data-tilt-max="5">
+            <div class="glass-card p-4 rounded-3xl overflow-hidden shadow-2xl border border-white/10 group">
+                <div class="rounded-2xl overflow-hidden relative">
+                    <img src="image_cd92fc.png" alt="Ремонт пральних машин у Дніпрі" class="w-full h-96 object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0b111e] via-transparent to-transparent opacity-60"></div>
+                </div>
+                <div class="p-4 text-center">
+                    <span class="text-xs text-gray-400 font-mono">★★★★★</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ИНФОРМАЦИОННАЯ ПАНЕЛЬ -->
+    <section class="py-12 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="glass-card p-6 md:p-8 rounded-3xl grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8" data-aos="fade-up">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-cyan-500/10 rounded-xl flex items-center justify-center border border-cyan-500/30 text-cyan-400 shrink-0">
+                    <i class="fa-solid fa-map-location-dot text-lg"></i>
+                </div>
+                <div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">Адреса</p>
+                    <p class="text-gray-200 text-sm md:text-base font-medium">вул. Вартових Неба, 38, Дніпро</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-cyan-500/10 rounded-xl flex items-center justify-center border border-cyan-500/30 text-cyan-400 shrink-0">
+                    <i class="fa-solid fa-clock text-lg"></i>
+                </div>
+                <div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">Графік роботи</p>
+                    <p class="text-gray-200 text-sm md:text-base font-medium">Пн – Сб: 09:00–21:00 | Нд: 09:00–17:00</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center border border-emerald-500/30 text-emerald-400 shrink-0">
+                    <i class="fa-solid fa-circle-check text-lg animate-pulse"></i>
+                </div>
+                <div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">Статус</p>
+                    <p class="text-emerald-400 text-sm md:text-base font-bold tracking-wide">Працюємо зараз</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК "ЩО МИ ВАМ ПРОПОНУЄМО" -->
+    <section id="propositions" class="py-20 px-4 md:px-12 max-w-7xl mx-auto relative">
+        <div class="text-center space-y-4 mb-12" data-aos="fade-up">
+            <h2 class="heading-font text-xl sm:text-3xl md:text-4xl font-black">Що ми вам <span class="text-cyan-400">пропонуємо</span></h2>
+            <p class="text-gray-400 max-w-xl mx-auto text-xs md:text-base font-light">Надійний сервіс, створений для вашого комфорту та впевненості.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Карта 1 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/5 hover:border-cyan-500/30 transition-all duration-300" data-aos="zoom-in" data-aos-delay="100">
+                <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-black font-bold mb-4 shadow-lg shadow-cyan-500/20">
+                    <i class="fa-solid fa-bolt text-lg"></i>
+                </div>
+                <h3 class="heading-font text-base font-bold mb-2 text-white">Оперативний виїзд</h3>
+                <p class="text-gray-400 text-xs md:text-sm font-light">Майстер приїжджає у чітко домовлений час прямо в день звернення.</p>
+            </div>
+            <!-- Карта 2 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/5 hover:border-cyan-500/30 transition-all duration-300" data-aos="zoom-in" data-aos-delay="200">
+                <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-black font-bold mb-4 shadow-lg shadow-cyan-500/20">
+                    <i class="fa-solid fa-magnifying-glass-chart text-lg"></i>
+                </div>
+                <h3 class="heading-font text-base font-bold mb-2 text-white">Точна діагностика</h3>
+                <p class="text-gray-400 text-xs md:text-sm font-light">Визначення точної причини поломки за перші 10 хвилин візиту.</p>
+            </div>
+            <!-- Карта 3 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/5 hover:border-cyan-500/30 transition-all duration-300" data-aos="zoom-in" data-aos-delay="300">
+                <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-black font-bold mb-4 shadow-lg shadow-cyan-500/20">
+                    <i class="fa-solid fa-handshake text-lg"></i>
+                </div>
+                <h3 class="heading-font text-base font-bold mb-2 text-white">Чесна ціна</h3>
+                <p class="text-gray-400 text-xs md:text-sm font-light">Жодних прихованих платежів. Адекватна вартість деталей та роботи.</p>
+            </div>
+            <!-- Карта 4 -->
+            <div class="glass-card p-6 rounded-2xl border border-white/5 hover:border-cyan-500/30 transition-all duration-300" data-aos="zoom-in" data-aos-delay="400">
+                <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center text-black font-bold mb-4 shadow-lg shadow-cyan-500/20">
+                    <i class="fa-solid fa-shield-halved text-lg"></i>
+                </div>
+                <h3 class="heading-font text-base font-bold mb-2 text-white">Охайність та якість</h3>
+                <p class="text-gray-400 text-xs md:text-sm font-light">Робота виконується акуратно.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section id="reviews" class="py-20 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center space-y-4 mb-12" data-aos="fade-up">
+            <h2 class="heading-font text-xl sm:text-3xl md:text-4xl font-black">Відгуки наших <span class="text-cyan-400">клієнтів</span></h2>
+            <p class="text-gray-400 max-w-xl mx-auto text-xs md:text-base font-light">Реальна історія успіху з оцінкою 5.0 на Google Maps.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Отзыв 1 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-tilt data-tilt-max="8">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <div class="flex text-amber-400 gap-0.5 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <span class="text-xs text-gray-500">4 місяці тому</span>
+                    </div>
+                    <p class="text-gray-300 text-xs md:text-sm leading-relaxed">"Дуже задоволена роботою майстра! Швидко приїхав, одразу знайшов причину поломки та все детально пояснив на місці. Працює акуратно, професійно. Рекомендую на 100%!"</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-white/5 flex items-center gap-3">
+                    <div class="w-8 h-8 bg-cyan-500/20 rounded-full flex items-center justify-center text-cyan-400 font-bold text-xs">АВ</div>
+                    <div>
+                        <h4 class="text-xs font-semibold text-white">Анна Вожжова</h4>
+                        <p class="text-[10px] text-gray-500">Місцевий експерт</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Отзыв 2 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-tilt data-tilt-max="8">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <div class="flex text-amber-400 gap-0.5 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <span class="text-xs text-gray-500">3 місяці тому</span>
+                    </div>
+                    <p class="text-gray-300 text-xs md:text-sm leading-relaxed">"Майстер Олександр справжній професіонал, відремонтував пральну машину за 10 хвилин, практично з першої хвилини зрозумів у чому проблема. Був дуже ввічливим, охайним."</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-white/5 flex items-center gap-3">
+                    <div class="w-8 h-8 bg-blue-500/20 rounded-full flex items-center justify-center text-blue-400 font-bold text-xs">ІМ</div>
+                    <div>
+                        <h4 class="text-xs font-semibold text-white">Ира Мазур</h4>
+                        <p class="text-[10px] text-gray-500">Клієнт</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Отзыв 3 -->
+            <div class="glass-card p-5 rounded-2xl flex flex-col justify-between" data-aos="fade-up" data-tilt data-tilt-max="8">
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <div class="flex text-amber-400 gap-0.5 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <span class="text-xs text-gray-500">4 місяці тому</span>
+                    </div>
+                    <p class="text-gray-300 text-xs md:text-sm leading-relaxed">"Машинка була відремонтована за один день. Майстер підлаштувався під ввімкнення світла, швидко все відремонтував. Пральна машинка працює) Велика подяка майстру."</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-white/5 flex items-center gap-3">
+                    <div class="w-8 h-8 bg-pink-500/20 rounded-full flex items-center justify-center text-pink-400 font-bold text-xs">I</div>
+                    <div>
+                        <h4 class="text-xs font-semibold text-white">Inna</h4>
+                        <p class="text-[10px] text-gray-500">Клієнт</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="border-t border-white/5 bg-[#070b14] py-8 text-center text-gray-500 text-xs px-4">
+        <p>&copy; 2026 Ремонт пральних машин Дніпро. Всі права захищено.</p>
+    </footer>
+
+    <!-- СКРИПТЫ -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script>
+        AOS.init({ once: true });
+        // Включаем 3D наклон только на экранах больше мобильных, чтобы не мешать скроллу пальцем
+        if (window.innerWidth > 768) {
+            VanillaTilt.init(document.querySelectorAll("[data-tilt]"));
+        }
+    </script>
+</body>
+</html>
